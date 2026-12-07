@@ -1,4 +1,4 @@
-# Keep “Disable default frame rate for games” open persistently on Google Pixel
+# Keep “Disable default frame rate for games” open persistently on Redmi 2+
 ## This module needs AxManager or Xadkern
 Tested on 
-Google Pixel 7(panther)
+Redmi 2+ 7(panther)
